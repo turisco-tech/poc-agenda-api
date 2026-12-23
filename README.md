@@ -52,25 +52,24 @@ Orquestração profissional utilizando o provedor líder de nuvem.
 
 ---
 
-## 📈 Análise de Mercado & Visão de Carreira
+## 📈 O Que Este Projeto Demonstra
+Este projeto percorre o caminho completo de uma funcionalidade: do código em Java 21 até a aplicação rodando na nuvem, com qualidade verificada em cada etapa.
 
-Um profissional que domina este fluxo completo — da escrita do código em Java 21 ao troubleshooting de memória em instâncias EC2 — atinge o perfil de **Especialista/Arquiteto de Soluções**.
-
-### O Arquiteto de 20k+
-No mercado atual, salários acima de **R$ 20.000,00** são destinados a desenvolvedores que possuem a "visão sistêmica". Isso inclui:
-* **Domínio de Cloud:** Não apenas codar, mas saber onde e como o código roda.
-* **Cultura DevOps:** Automatizar para reduzir o erro humano.
-* **Eficiência de Recursos:** Saber rodar aplicações complexas em infraestruturas enxutas.
+### Competências Praticadas
+* **Visão de ponta a ponta:** código, pipeline, container e infraestrutura no mesmo fluxo.
+* **Cultura DevOps:** deploy automatizado a cada push na `main`, sem passos manuais.
+* **Eficiência de recursos:** uma aplicação distribuída rodando em instâncias `t3.micro`, dentro do Free Tier da AWS.
+* **Troubleshooting:** diagnóstico de CPU e memória das tarefas no ECS a partir dos logs no CloudWatch.
 
 ---
 
 ## 🚀 Próximos Passos (Roadmap 2.0)
 
 Este projeto está em constante evolução. As próximas etapas incluem:
-- [ ] **Clean Architecture & DDD:** Refatoração do core para máxima testabilidade.
+- [x] **Clean Architecture & DDD:** Refatoração do core para máxima testabilidade.
 - [ ] **AI Agents Integration:** Uso de servidores MCP e agentes de IA para aceleração de desenvolvimento.
-- [ ] **Mensageria com Kafka:** Implementação de comunicação assíncrona para processamento pesado.
-- [ ] **Microsserviço de Dashboard:** Expansão para arquitetura distribuída e computação de grande porte.
+- [x] **Mensageria com Kafka:** Implementação de comunicação assíncrona para processamento pesado.
+- [x] **Microsserviço de Dashboard:** Expansão para arquitetura distribuída e computação de grande porte.
 
 ---
 
@@ -81,4 +80,4 @@ Para absorver este conhecimento, recomenda-se:
 3.  **Networking:** Altere os Security Groups para entender como o tráfego é barrado ou liberado.
 
 ---
-**Desenvolvido por Marcos Turisco** - Especialista em Java & Cloud Architecture.
+**Desenvolvido por Marcos Turisco** - Senior Software Engineer | Java, Spring Boot & Cloud.
